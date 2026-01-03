@@ -1,0 +1,33 @@
+﻿src/components/layout/DashboardLayout.tsx(5,78): error TS6133: 'BarChart' is declared but its value is never read.
+src/contexts/AuthContext.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+src/contexts/AuthContext.tsx(1,65): error TS1484: 'ReactNode' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/contexts/DataContext.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+src/contexts/DataContext.tsx(1,65): error TS1484: 'ReactNode' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/pages/admin/AdminDashboard.tsx(2,39): error TS6133: 'FileText' is declared but its value is never read.
+src/pages/admin/AdminDashboard.tsx(7,43): error TS6133: 'getEmployeeCount' is declared but its value is never read.
+src/pages/admin/SalaryConfigPage.tsx(2,10): error TS6133: 'DollarSign' is declared but its value is never read.
+src/pages/admin/SystemLogsPage.tsx(3,18): error TS6133: 'Filter' is declared but its value is never read.
+src/pages/admin/UserManagementPage.tsx(8,18): error TS6133: 'departments' is declared but its value is never read.
+src/pages/auth/SignUpPage.tsx(3,10): error TS6133: 'Eye' is declared but its value is never read.
+src/pages/auth/SignUpPage.tsx(3,15): error TS6133: 'EyeOff' is declared but its value is never read.
+src/pages/auth/SignUpPage.tsx(32,25): error TS2345: Argument of type '{ firstName: string; lastName: string; email: string; phone: string; companyName: string; role: "Employee"; status: "Active"; department: string; designation: string; employeeType: "FullTime"; workLocation: string; joiningDate: string; }' is not assignable to parameter of type 'Omit<User, "password" | "isFirstLogin" | "id" | "loginId" | "createdAt" | "leaveBalances">'.
+  Property 'createdBy' is missing in type '{ firstName: string; lastName: string; email: string; phone: string; companyName: string; role: "Employee"; status: "Active"; department: string; designation: string; employeeType: "FullTime"; workLocation: string; joiningDate: string; }' but required in type 'Omit<User, "password" | "isFirstLogin" | "id" | "loginId" | "createdAt" | "leaveBalances">'.
+src/pages/employee/AttendancePage.tsx(14,9): error TS6133: 'daysInMonth' is declared but its value is never read.
+src/pages/employee/AttendancePage.tsx(26,9): error TS6133: 'getStatusIcon' is declared but its value is never read.
+src/pages/employee/EmployeeDashboard.tsx(3,58): error TS6133: 'AlertCircle' is declared but its value is never read.
+src/pages/employee/MyProfilePage.tsx(3,16): error TS6133: 'Mail' is declared but its value is never read.
+src/pages/employee/MyProfilePage.tsx(3,22): error TS6133: 'Phone' is declared but its value is never read.
+src/pages/employee/MyProfilePage.tsx(3,29): error TS6133: 'MapPin' is declared but its value is never read.
+src/pages/employee/MyProfilePage.tsx(3,37): error TS6133: 'Calendar' is declared but its value is never read.
+src/pages/employee/MyProfilePage.tsx(18,23): error TS2345: Argument of type '{ phone: string; dateOfBirth: string; maritalStatus: string; bloodGroup: string; }' is not assignable to parameter of type 'Partial<User>'.
+  Types of property 'maritalStatus' are incompatible.
+    Type 'string' is not assignable to type '"Single" | "Married" | "Divorced" | "Widowed" | undefined'.
+src/pages/employee/SalaryPage.tsx(5,10): error TS6133: 'formatDate' is declared but its value is never read.
+src/pages/hr/AttendanceManagementPage.tsx(3,10): error TS6133: 'Clock' is declared but its value is never read.
+src/pages/hr/EmployeeDetailPage.tsx(3,44): error TS6133: 'Briefcase' is declared but its value is never read.
+src/pages/hr/EmployeesPage.tsx(4,24): error TS6133: 'Filter' is declared but its value is never read.
+src/pages/hr/HRDashboard.tsx(2,49): error TS6133: 'TrendingUp' is declared but its value is never read.
+src/pages/hr/HRDashboard.tsx(2,61): error TS6133: 'FileText' is declared but its value is never read.
+src/utils/calculations.ts(1,32): error TS6196: 'EmployeePayroll' is declared but never used.
+src/utils/calculations.ts(24,3): error TS6133: 'leaveDays' is declared but its value is never read.
+src/utils/dateUtils.ts(1,76): error TS6133: 'isWeekend' is declared but its value is never read.
